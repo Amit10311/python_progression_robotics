@@ -11,3 +11,36 @@
 - Use variables to store, retrieve and calculate information
 
 - Utilize core programming tools such as functions and loops
+
+**TODO**
+- [ ] Python basics and syntax
+- [ ] Variables and expressions
+- [ ] Conditional statements (if, else)
+- [ ] Functions
+- [ ] Loops (for, while)
+- [ ] Strings
+- [ ] Lists and dictionaries
+- [ ] File handling
+
+### My recommendation
+
+Follow the course in order:
+- Watch each lecture.
+
+- Write the code yourself.
+
+- Complete every exercise.
+
+- Practice without looking at the solutions.
+
+### Virtual Environment  
+
+```powershell
+py -3.13 -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+```
+
+### Resources 
+
+1. **Course Book :** https://www.py4e.com/html3/
