@@ -8,7 +8,7 @@ This repository contains my learning journey through the **Python for Everybody 
 
 The specialization covers fundamental programming concepts, data structures, web data access, databases, and data visualization using Python.
 
-## 📚 Courses
+### 📚 Courses
 
 | # | Course | Estimated Duration |
 |---|---|---:|
@@ -20,7 +20,7 @@ The specialization covers fundamental programming concepts, data structures, web
 
 **Total estimated duration: 79 hours**
 
-## 🎯 Learning Objectives
+### 🎯 Learning Objectives
 
 - Understand Python fundamentals and programming concepts.
 - Work with data structures such as lists, dictionaries, and tuples.
@@ -28,7 +28,7 @@ The specialization covers fundamental programming concepts, data structures, web
 - Work with databases using Python and SQL.
 - Build applications for data retrieval, processing, and visualization.
 
-## 🛠️ Technologies
+### 🛠️ Technologies
 
 - Python
 - SQL
@@ -36,6 +36,6 @@ The specialization covers fundamental programming concepts, data structures, web
 - XML and JSON
 - HTTP and Web APIs
 
-## 📂 Repository Structure
+### 📂 Repository Structure
 
 Each course has its own directory containing my notes, exercises, assignments, and projects.
