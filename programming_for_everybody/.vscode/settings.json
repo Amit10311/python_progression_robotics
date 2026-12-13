@@ -1,0 +1,8 @@
+{
+  // Disable confirmation when deleting files in the explorer (default: true)
+  "explorer.confirmDelete": false,
+  // Trim trailing whitespace in files
+  "files.trimTrailingWhitespace": true,
+  "editor.inlineSuggest.enabled": false,
+  "editor.mouseWheelZoom": true,
+}
