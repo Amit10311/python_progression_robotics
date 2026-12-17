@@ -1,4 +1,4 @@
-# Chapter 1 – Quiz
+## Chapter 1 – Quiz
 
 **1. When Python is running in interactive mode and displaying the chevron prompt (`>>>`), what question is Python asking you?**
 

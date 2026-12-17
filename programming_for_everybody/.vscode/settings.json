@@ -5,4 +5,12 @@
   "files.trimTrailingWhitespace": true,
   "editor.inlineSuggest.enabled": false,
   "editor.mouseWheelZoom": true,
+  // Code Runner configuration
+  "code-runner.executorMap": {
+    "python": "py -u"
+  },
+  // Clear previous output before running (default: true)
+  "code-runner.clearPreviousOutput": true,
+  // Run in Terminal to support interactive input (default: true)(Use to support interactive input)
+  "code-runner.runInTerminal": false
 }
