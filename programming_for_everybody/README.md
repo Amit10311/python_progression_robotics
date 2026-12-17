@@ -33,7 +33,7 @@ Follow the course in order:
 
 - Practice without looking at the solutions.
 
-### Virtual Environment  
+### Virtual Environment
 
 ```powershell
 py -3.13 -m venv .venv
@@ -41,6 +41,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-### Resources 
+### Resources
 
 1. **Course Book :** https://www.py4e.com/html3/
+2. **Course ppt, Materials:** https://www.py4e.com/lessons

@@ -12,5 +12,10 @@
   // Clear previous output before running (default: true)
   "code-runner.clearPreviousOutput": true,
   // Run in Terminal to support interactive input (default: true)(Use to support interactive input)
-  "code-runner.runInTerminal": false
+  "code-runner.runInTerminal": true,
+  "cSpell.words": [
+    "Irevlenet"
+  ],
+    "[python]": {
+    "editor.defaultFormatter": "ms-python.python"}
 }
