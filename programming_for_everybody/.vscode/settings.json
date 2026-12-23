@@ -16,6 +16,20 @@
   "cSpell.words": [
     "Irevlenet"
   ],
-    "[python]": {
-    "editor.defaultFormatter": "ms-python.python"}
+  // Python Interpreter Settings
+  // Use "python" as the default interpreter
+  "python.defaultInterpreterPath": "python",
+  // Enable basic Python static type checking
+  "python.analysis.typeCheckingMode": "basic",
+  // Configure Python-specific editor settings
+  "[python]": {
+    // Use the Ruff extension as the default Python formatter
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  // Enable Ruff linting
+  "ruff.lint.enable": true,
+  // Automatically format files when they are saved
+  "editor.formatOnSave": true
+  // Apply Ruff fixes automatically
+  // "ruff.fixAll": true
 }
